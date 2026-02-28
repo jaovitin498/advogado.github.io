@@ -1,8 +1,27 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-dark: #0f0f0f;
+  --color-dark-mid: #1a1a1a;
+  --color-surface: #242424;
+  --color-gold: #c9a84c;
+  --color-gold-light: #e2c97e;
+  --color-cream: #f5f0e8;
+  --color-text-muted: #888;
+
+  --font-display: 'Cormorant Garamond', serif;
+  --font-body: 'Jost', sans-serif;
+
+  --spacing-section: 6rem;
+  --border-radius: 2px;
+  --transition-base: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
 
 img {
